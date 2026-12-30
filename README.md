@@ -17,7 +17,7 @@ Ph.D. in Aerospace Engineering (flight control), Seoul National University
 
 ### 🔭 Now
 
-- **Equipment automation (since Dec 2026)** — a platform that lets equipment engineers connect AI agents and tool control to web apps they build themselves; I lead its optimization work, work on anomaly-detection and vision models, and lead the effort to bring separately built models into one shared MLOps pipeline.
+- **Equipment automation (since Dec 2026)** — I lead optimization and anomaly detection on a platform that connects AI agents and tool control to web apps equipment engineers build themselves. The goal is closed-loop recovery: detect a deviation, recommend new settings, and apply them with engineers in the loop. I also lead the design of a shared automatic-training system for vision models, from retraining triggers and data curation to release gates and rollback.
 - **LLM systems and agents** — stood up a self-hosted serving stack on GPU supercomputing (frontier open-weight MoE LLMs and image generation behind a LiteLLM team gateway; vLLM tuned with FP8/FP4, tensor parallelism, and multi-token-prediction decoding for ~3x faster generation), and 10+ collaborating agent bots that engineers use from chat — retrieval, tool calling, and the Model Context Protocol, traced and evaluated in production.
 - **MLOps for a 100+ model surrogate-model zoo** — process, sensor, and defect/yield models turned into versioned, agent-callable tools.
 - **Production ML for memory semiconductor engineering** — predictive and optimization models built for noisy, scarce, and shifting real-world data.
