@@ -9,7 +9,7 @@ Ph.D. in Aerospace Engineering (flight control), Seoul National University
 
 [![Homepage](https://img.shields.io/badge/Homepage-jihoonlee91.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white)](https://jihoonlee91.github.io/)
 [![Blog](https://img.shields.io/badge/Blog-latest%20posts-f97316?style=flat-square&logo=rss&logoColor=white)](https://jihoonlee91.github.io/blog.html)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-230%2B%20citations-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.co.kr/citations?user=vNY8rPEAAAAJ)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-240%2B%20citations-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.co.kr/citations?user=vNY8rPEAAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--5327--824X-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-5327-824X)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jihoon91-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jihoon91)
 
@@ -17,7 +17,8 @@ Ph.D. in Aerospace Engineering (flight control), Seoul National University
 
 ### 🔭 Now
 
-- **LLM systems and agents** — a self-hosted serving stack on GPU supercomputing (frontier open-weight MoE LLMs and image generation behind a LiteLLM team gateway; vLLM tuned with FP8/FP4, tensor parallelism, and multi-token-prediction decoding for ~3x faster generation), and 10+ collaborating agent bots that engineers use from chat — retrieval, tool calling, and the Model Context Protocol, traced and evaluated in production.
+- **Equipment automation (since Dec 2026)** — a platform that lets equipment engineers connect AI agents and tool control to web apps they build themselves; I lead its optimization work, work on anomaly-detection and vision models, and lead the effort to bring separately built models into one shared MLOps pipeline.
+- **LLM systems and agents** — stood up a self-hosted serving stack on GPU supercomputing (frontier open-weight MoE LLMs and image generation behind a LiteLLM team gateway; vLLM tuned with FP8/FP4, tensor parallelism, and multi-token-prediction decoding for ~3x faster generation), and 10+ collaborating agent bots that engineers use from chat — retrieval, tool calling, and the Model Context Protocol, traced and evaluated in production.
 - **MLOps for a 100+ model surrogate-model zoo** — process, sensor, and defect/yield models turned into versioned, agent-callable tools.
 - **Production ML for memory semiconductor engineering** — predictive and optimization models built for noisy, scarce, and shifting real-world data.
 - **Embedded with process and equipment engineers** — turning open-ended engineering questions into deployed, model-based tools.
@@ -31,7 +32,7 @@ Ph.D. in Aerospace Engineering (flight control), Seoul National University
 ### 🛩️ Before
 
 - Ph.D. at the SNU Flight Dynamics and Control Lab — morphing-aircraft modeling and LPV / robust control, autonomous carrier landing, search-and-rescue path planning.
-- 43 publications, including *IEEE Transactions on Aerospace and Electronic Systems* (×2), *IEEE Access*, and *Sensors* — 230+ citations, h-index 8.
+- 43 publications, including *IEEE Transactions on Aerospace and Electronic Systems* (×2), *IEEE Access*, and *Sensors* — 240+ citations, h-index 9.
 
 ### 📄 Selected publications
 
